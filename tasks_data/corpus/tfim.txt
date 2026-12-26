@@ -1,0 +1,7 @@
+The transverse-field Ising model (TFIM) is a canonical model in quantum many-body
+physics, defined by the Hamiltonian H = -J sum(Z_i Z_{i+1}) - h sum(X_i).
+The first term favors ferromagnetic alignment of neighboring spins, while the
+transverse field h induces quantum fluctuations. In the thermodynamic limit the
+model exhibits a quantum phase transition at the critical point h = J = 1,
+separating the ferromagnetic phase (h < 1) from the paramagnetic phase (h > 1).
+For finite systems the sharp transition is smoothed into a rapid crossover.

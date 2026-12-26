@@ -1,0 +1,5 @@
+Adam is a stochastic gradient-based optimizer widely used in deep learning.
+It maintains per-parameter adaptive learning rates estimated from first and
+second moments of the gradients, with bias correction in the early iterations.
+Compared with plain SGD, Adam usually converges faster and is less sensitive to
+the choice of learning rate.
